@@ -2,7 +2,7 @@ name: Build So Tay CMRP v3.5.1 APK
 on:
   push:
     paths:
-      - 'SoTayCMRP_v3.5.1_Android_Build.zip'
+      - 'SoTayCMRP_v3.5.1_Android_Build_fix.zip'
       - '.github/workflows/build-cmrp-v351.yml'
   workflow_dispatch:
 permissions:
@@ -22,7 +22,7 @@ jobs:
       - name: Extract Android project
         run: |
           mkdir -p android-project
-          unzip -q SoTayCMRP_v3.5.1_Android_Build.zip -d android-project
+          unzip -q SoTayCMRP_v3.5.1_Android_Build_fix.zip -d android-project
           test -f android-project/settings.gradle
           test -f android-project/app/src/main/assets/index.html
       - name: Build APK
