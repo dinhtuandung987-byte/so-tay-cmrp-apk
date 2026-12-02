@@ -2,6 +2,10 @@ name: Build So Tay CMRP v3.4 APK
 
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - 'SoTayCMRP_AndroidStudio_v3.4.zip'
+      - '.github/workflows/build-sotay-cmrp-apk.yml'
 
 permissions:
   contents: read
