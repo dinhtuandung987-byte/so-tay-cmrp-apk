@@ -3,7 +3,7 @@ name: Build CMRP Android v3.5.1
 on:
   push:
     paths:
-      - 'SoTayCMRP_v3.5.1_Android_Build.zip'
+      - 'SoTayCMRP_v3.5.1_Android_Build_fix.zip'
       - '.github/workflows/build-cmrp-v351-wrapper.yml'
   workflow_dispatch:
 
@@ -24,9 +24,9 @@ jobs:
           gradle-version: '8.9'
       - name: Extract Android project
         run: |
-          test -f SoTayCMRP_v3.5.1_Android_Build.zip
+          test -f SoTayCMRP_v3.5.1_Android_Build_fix.zip
           mkdir android-project
-          unzip -q SoTayCMRP_v3.5.1_Android_Build.zip -d android-project
+          unzip -q SoTayCMRP_v3.5.1_Android_Build_fix.zip -d android-project
           test -f android-project/settings.gradle
           test -f android-project/app/src/main/assets/index.html
       - name: Build APK
